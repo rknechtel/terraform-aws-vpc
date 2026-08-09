@@ -1,0 +1,8 @@
+*.swp
+.idea
+.terraform*
+backend.tf
+terraform.tfstate
+#*.tfvars
+/es
+/.vs
